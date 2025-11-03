@@ -1,4 +1,4 @@
-## Nearest neighbout
+## Nearest neighbour
 Placeholder
 
 ## Bilinear interpolation
