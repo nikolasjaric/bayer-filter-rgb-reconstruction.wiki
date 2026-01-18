@@ -1,6 +1,6 @@
 # Rekonstrukcija RGB signala iz Bayerova filtra u digitalnim kamerama
 
-U ovom GitHub repozitoriju nalazi se projekt čija je tema R**ekonstrukcija RGB signala iz Bayerova filtra u digitalnim kamerama.** Napravljen je u svrhu kolegija Projekt R na Fakultetu elektrotehnike i računarstva u sklopu Sveučilišta u Zagrebu.
+U ovom GitHub repozitoriju nalazi se projekt čija je tema R**ekonstrukcija RGB signala iz Bayerova filtra u digitalnim kamerama.** Napravljen je u okviru kolegija Projekt R na Fakultetu elektrotehnike i računarstva u sklopu Sveučilišta u Zagrebu.
 
 Autori projekta su:
 
